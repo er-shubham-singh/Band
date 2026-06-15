@@ -75,7 +75,7 @@ function About() {
       </section>
 
       {/* Team */}
-      <section className="py-16 sm:py-24" style={{ background: 'var(--ivory-dark)' }}>
+      {/* <section className="py-16 sm:py-24" style={{ background: 'var(--ivory-dark)' }}>
         <div className="section-frame">
           <motion.div className="text-center mb-12" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}>
             <span className="section-label">Our Team</span>
@@ -101,7 +101,7 @@ function About() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <CTASection />
     </div>

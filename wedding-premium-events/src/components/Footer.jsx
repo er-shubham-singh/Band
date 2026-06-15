@@ -67,28 +67,96 @@ function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
-            <p className="text-xs font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: 'var(--gold)' }}>Contact Us</p>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3 text-sm" style={{ color: 'rgba(255,255,255,0.55)' }}>
-                <FiPhone className="h-4 w-4 flex-shrink-0 mt-0.5" style={{ color: 'var(--gold)' }} />
-                <span>+91 81234 56789</span>
-              </li>
-              <li className="flex items-start gap-3 text-sm" style={{ color: 'rgba(255,255,255,0.55)' }}>
-                <FiMail className="h-4 w-4 flex-shrink-0 mt-0.5" style={{ color: 'var(--gold)' }} />
-                <span>hello@greatpopularband.in</span>
-              </li>
-              <li className="flex items-start gap-3 text-sm" style={{ color: 'rgba(255,255,255,0.55)' }}>
-                <FiMapPin className="h-4 w-4 flex-shrink-0 mt-0.5" style={{ color: 'var(--gold)' }} />
-                <span>Serving Pan India — Mumbai, Delhi, Pune & beyond</span>
-              </li>
-            </ul>
-            <a href="https://wa.me/918123456789"
-              className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
-              style={{ background: '#25d366', color: 'white', boxShadow: '0 4px 16px rgba(37,211,102,0.3)' }}>
-              <RiWhatsappLine className="h-4 w-4" /> Chat on WhatsApp
-            </a>
-          </div>
+<div>
+  <p
+    className="text-xs font-semibold tracking-[0.22em] uppercase mb-5"
+    style={{ color: 'var(--gold)' }}
+  >
+    Contact Us
+  </p>
+
+  <ul className="space-y-4">
+    <li
+      className="flex items-start gap-3 text-sm"
+      style={{ color: 'rgba(255,255,255,0.75)' }}
+    >
+      <FiPhone
+        className="h-4 w-4 flex-shrink-0 mt-0.5"
+        style={{ color: 'var(--gold)' }}
+      />
+      <div>
+        <a href="tel:+918630920806" className="hover:underline">
+          +91 8630920806
+        </a>
+        <br />
+        <a href="tel:+916396335153" className="hover:underline">
+          +91 6396335153
+        </a>
+      </div>
+    </li>
+
+    <li
+      className="flex items-start gap-3 text-sm"
+      style={{ color: 'rgba(255,255,255,0.75)' }}
+    >
+      <FiMail
+        className="h-4 w-4 flex-shrink-0 mt-0.5"
+        style={{ color: 'var(--gold)' }}
+      />
+      <a
+        href="mailto:greatpopularbanddehradun@gmail.com"
+        className="hover:underline"
+      >
+        greatpopularbanddehradun@gmail.com
+      </a>
+    </li>
+
+    <li
+      className="flex items-start gap-3 text-sm"
+      style={{ color: 'rgba(255,255,255,0.75)' }}
+    >
+      <FiMapPin
+        className="h-4 w-4 flex-shrink-0 mt-0.5"
+        style={{ color: 'var(--gold)' }}
+      />
+      <span>
+        Serving Pan India – Uttarakhand, Uttar Pradesh, Delhi NCR & Beyond
+      </span>
+    </li>
+  </ul>
+
+  <div className="mt-6 flex flex-wrap gap-3">
+    <a
+      href="https://wa.me/918630920806"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
+      style={{
+        background: '#25d366',
+        color: 'white',
+        boxShadow: '0 4px 16px rgba(37,211,102,0.3)',
+      }}
+    >
+      <RiWhatsappLine className="h-4 w-4" />
+      WhatsApp 8630920806
+    </a>
+
+    <a
+      href="https://wa.me/916396335153"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
+      style={{
+        background: '#25d366',
+        color: 'white',
+        boxShadow: '0 4px 16px rgba(37,211,102,0.3)',
+      }}
+    >
+      <RiWhatsappLine className="h-4 w-4" />
+      WhatsApp 6396335153
+    </a>
+  </div>
+</div>
         </div>
 
         <hr style={{ borderColor: 'rgba(255,255,255,0.08)', margin: '3rem 0 1.5rem' }} />

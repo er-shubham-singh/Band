@@ -67,12 +67,44 @@ function Contact() {
               We're Here for Your Celebration
             </h2>
             <div className="space-y-5">
-              {[
-                { icon: FiPhone, label: 'Phone', val: '+91 81234 56789', href: 'tel:+918123456789' },
-                { icon: RiWhatsappLine, label: 'WhatsApp', val: '+91 81234 56789', href: 'https://wa.me/918123456789' },
-                { icon: FiMail, label: 'Email', val: 'hello@whiteorchidevents.in', href: 'mailto:hello@whiteorchidevents.in' },
-                { icon: FiMapPin, label: 'Location', val: 'Mumbai, India — Pan-India Service', href: null }
-              ].map(({ icon: Icon, label, val, href }) => (
+{[
+  {
+    icon: FiPhone,
+    label: 'Call Us',
+    val: '+91 8630920806',
+    href: 'tel:+918630920806'
+  },
+  {
+    icon: FiPhone,
+    label: 'Call Us',
+    val: '+91 6396335153',
+    href: 'tel:+916396335153'
+  },
+  {
+    icon: RiWhatsappLine,
+    label: 'WhatsApp',
+    val: '+91 8630920806',
+    href: 'https://wa.me/918630920806'
+  },
+  {
+    icon: RiWhatsappLine,
+    label: 'WhatsApp',
+    val: '+91 6396335153',
+    href: 'https://wa.me/916396335153'
+  },
+  {
+    icon: FiMail,
+    label: 'Email',
+    val: 'greatpopularbanddehradun@gmail.com',
+    href: 'mailto:greatpopularbanddehradun@gmail.com'
+  },
+  {
+    icon: FiMapPin,
+    label: 'Service Area',
+    val: 'Serving Pan India – Uttarakhand, Uttar Pradesh, Delhi NCR & Beyond',
+    href: null
+  }
+].map(({ icon: Icon, label, val, href }) => (
                 <div key={label} className="flex items-start gap-4 card-royal p-5">
                   <div className="h-10 w-10 rounded-full flex items-center justify-center flex-shrink-0"
                     style={{ background: 'var(--crimson-light)', color: 'var(--crimson)' }}>
