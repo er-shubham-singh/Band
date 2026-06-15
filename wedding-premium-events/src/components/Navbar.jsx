@@ -38,7 +38,7 @@ function Navbar() {
           <NavLink to="/" className="flex items-center gap-3 group">
             <div className="relative h-11 w-11 flex items-center justify-center rounded-full overflow-hidden"
               style={{ background: 'linear-gradient(135deg, #9b1c1c, #7f1d1d)', boxShadow: '0 4px 14px rgba(155,28,28,0.3)' }}>
-              <img src="/logo.jpeg" alt="Great Popular Band logo" className="h-full w-full object-cover" />
+              <img src="/image.png" alt="Great Popular Band logo" className="h-full w-full object-cover" />
             </div>
             <div className="hidden sm:block">
               <p className="text-xs tracking-[0.22em] uppercase font-semibold" style={{ color: 'var(--gold)' }}>Great Popular</p>
@@ -74,12 +74,12 @@ function Navbar() {
 
           <div className="flex items-center gap-3">
             <a
-              href="tel:+918123456789"
+              href="tel:+918630920806"
               className="hidden md:inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-all"
               style={{ background: 'var(--gold-light)', color: 'var(--gold)', border: '1px solid rgba(184,147,63,0.25)' }}
             >
               <FiPhone className="h-4 w-4" />
-              +91 81234 56789
+              +91 86309 20806
             </a>
             {/* Mobile hamburger */}
             <button
