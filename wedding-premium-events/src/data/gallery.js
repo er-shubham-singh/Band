@@ -71,12 +71,12 @@ const galleryItems = [
     image: 'https://cdn.corenexis.com/files/c/1666331720.jpg',
     description: 'A reception lounge styled with marble, velvet, and subtle green accents.'
   },
-    {
-    title: 'Romantic reception lounge',
-    category: 'Reception',
-    image: 'https://cdn.corenexis.com/files/c/4642343720.jpg',
-    description: 'A reception lounge styled with marble, velvet, and subtle green accents.'
-  }
+  //   {
+  //   title: 'Romantic reception lounge',
+  //   category: 'Reception',
+  //   image: 'https://cdn.corenexis.com/files/c/4642343720.jpg',
+  //   description: 'A reception lounge styled with marble, velvet, and subtle green accents.'
+  // }
 ]
 
 const bandGalleryItems = [
