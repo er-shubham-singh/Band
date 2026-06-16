@@ -131,4 +131,28 @@ const bandGalleryItems = [
   description: 'Live band moments from premium wedding celebrations.'
 }))
 
+export const videoItems = [
+  {
+    id: 'baraat-highlights',
+    title: 'Grand Baraat Highlights',
+    description: 'A vibrant baraat procession with music, dance, and royal entry.',
+    src: 'https://www.w3schools.com/html/mov_bbb.mp4',
+    poster: '/band/one.jpg',
+  },
+  {
+    id: 'celebration-dance',
+    title: 'Celebration Dance Reel',
+    description: 'Dynamic wedding performances captured in motion.',
+    src: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    poster: '/band/two.jpg',
+  },
+  {
+    id: 'evening-festivities',
+    title: 'Evening Festivities',
+    description: 'Nighttime wedding celebrations with lighting and live entertainment.',
+    src: 'https://www.w3schools.com/html/movie.mp4',
+    poster: '/band/three.jpg',
+  },
+]
+
 export default [...galleryItems, ...bandGalleryItems]

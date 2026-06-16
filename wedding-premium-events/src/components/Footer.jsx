@@ -19,10 +19,16 @@ function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-5">
-              <div className="h-12 w-12 rounded-full flex items-center justify-center flex-shrink-0"
-                style={{ background: 'linear-gradient(135deg,#9b1c1c,#7f1d1d)' }}>
-                <span className="text-xl font-bold" style={{ color: '#f5e8c8', fontFamily: 'Playfair Display,serif' }}>W</span>
-              </div>
+<div
+  className="h-12 w-12 rounded-full overflow-hidden flex-shrink-0"
+  style={{ background: "linear-gradient(135deg,#9b1c1c,#7f1d1d)" }}
+>
+  <img
+    src="/image.png"
+    alt="Logo"
+    className="w-full h-full object-cover rounded-full"
+  />
+</div>
               <div>
                 <p className="font-bold text-lg text-white" style={{ fontFamily: 'Playfair Display,serif' }}>Great Popular Band</p>
                 <p className="text-xs tracking-widest" style={{ color: 'var(--gold)', opacity: 0.8 }}>PREMIUM BARAAT ENTERTAINMENT</p>

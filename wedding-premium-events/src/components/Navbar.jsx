@@ -38,7 +38,7 @@ function Navbar() {
           <NavLink to="/" className="flex items-center gap-3 group">
             <div className="relative h-11 w-11 flex items-center justify-center rounded-full overflow-hidden"
               style={{ background: 'linear-gradient(135deg, #9b1c1c, #7f1d1d)', boxShadow: '0 4px 14px rgba(155,28,28,0.3)' }}>
-              <img src="/image.png" alt="Great Popular Band logo" className="h-full w-full object-cover" />
+              <img src="/logo.jpeg" alt="Great Popular Band logo" className="h-full w-full object-cover" />
             </div>
             <div className="hidden sm:block">
               <p className="text-xs tracking-[0.22em] uppercase font-semibold" style={{ color: 'var(--gold)' }}>Great Popular</p>

@@ -36,12 +36,12 @@ function CTASection() {
             <a href="/contact" className="btn-gold gap-2 text-base">
               Request a Quote <FiArrowRight className="h-4 w-4" />
             </a>
-            <a href="tel:+918123456789"
+            <a href="tel:+918630920806"
               className="inline-flex items-center justify-center gap-2 rounded-full border-2 px-7 py-3.5 text-sm font-semibold transition-all duration-300"
               style={{ borderColor: 'rgba(255,255,255,0.35)', color: 'white' }}
               onMouseOver={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.1)' }}
               onMouseOut={e => { e.currentTarget.style.background = 'transparent' }}>
-              <FiPhone className="h-4 w-4" /> Call +91 81234 56789
+              <FiPhone className="h-4 w-4" /> Call 86309 20806
             </a>
           </div>
         </div>
