@@ -30,7 +30,7 @@ const services = [
   {
     title: 'Royal Baggi & Horses',
     category: 'Procession',
-    image: 'https://cdn.corenexis.com/files/c/3243982720.jpg',
+    image: 'https://cdn.corenexis.com/f/bWprjXNA3sG.jpg',
     description: 'Traditional royal chariots and horse arrangements for grand wedding processions.',
     features: ['Royal arrival theme', 'Horse-led procession', 'Decorated baggi seating']
   },
